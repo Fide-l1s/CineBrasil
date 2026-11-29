@@ -1,0 +1,43 @@
+.formulario {
+    max-width: 650px;
+    margin: 25px auto 0;
+    padding: 30px;
+    background-color: #ffffff;
+    border: 1px solid #d7e2ef;
+    border-radius: 12px;
+    }
+
+    .formulario label {
+        display: block;
+        font-weight: bold;
+        margin-top: 15px;
+        margin-bottom: 5px;
+        }
+
+        .formulario input,
+        .formulario textarea {
+        display: block;
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #9aafc5;
+        border-radius: 6px;
+        font-family: inherit;
+        font-size: 16px;
+        }
+
+        .formulario textarea {
+        resize: vertical;
+        }
+
+        .formulario button {
+        margin-top: 20px;
+        
+        padding: 12px 22px;
+        border: none;
+        border-radius: 6px;
+        background-color: #FFD500;
+        color: #000e30;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        }
